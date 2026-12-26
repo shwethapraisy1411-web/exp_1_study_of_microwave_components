@@ -214,6 +214,7 @@ A short section of waveguide with a probe transition to coax mounted on the broa
 * Study the basic principle of operation of the devices and components.
 * Know the typical application of each component.
 * Identify the E-field and H-field mode patterns in these devices.
+<img width="437" height="697" alt="image" src="https://github.com/user-attachments/assets/af4993bf-3e9c-4ab8-b502-a011ffdd5d6a" />
 
 
 ## Conclusion
